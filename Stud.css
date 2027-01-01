@@ -165,12 +165,13 @@ body {
   }
 
   .nav {
-    gap: 12px;
+    gap: 8px;
     border-radius: 15px;
+    padding:12px 6px;
   }
 
   .nav a {
-    font-size: 14px;
+    font-size: 12px;
   }
 
   .section {
