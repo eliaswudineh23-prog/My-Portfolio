@@ -184,4 +184,25 @@ body {
   .contact-links {
     gap: 15px;
   }
+.projects { display: flex; justify-content: center; }
+.card {
+  width: 100%;
+  max-width: 360px;
+  padding: 20px;
+  text-align: center;
+  background-color: #334155;
+  border-radius: 10px;
 }
+.card h3 { color: #38bdf8; }
+.card small { display: block; margin-bottom: 12px; }
+.card a {
+  display: inline-block;
+  padding: 8px 18px;
+  background-color: #38bdf8;
+  color: #0f172a;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+}
+
